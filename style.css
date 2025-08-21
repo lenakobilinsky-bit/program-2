@@ -1,0 +1,45 @@
+h1{
+border: 5px dashed rgb(162, 70, 216);
+text-transform: uppercase;
+padding: 10px 0px 10px 0px;
+}
+h2{
+border: 5px dashed rgb(197, 65, 65);
+background-image: linear-gradient(90deg,rgb(82, 194, 228), rgb(231, 119, 222),rgb(129, 77, 197));
+text-align: right;
+text-transform: uppercase;
+}
+.go{
+color: rgb(0, 140, 255);
+
+}
+.we{
+    border: 2px solid rgb(156, 11, 23);
+    color: rgb(212, 130, 245);
+}
+.you{
+    color: rgb(175, 243, 120);
+    font-size: 23px;
+}
+.red{
+    color: rgb(240, 191, 57);
+    background-color: rgb(92, 218, 43);
+    margin: 0px 0px 14px 0px;
+}
+.she{
+    color: rgb(39, 51, 224);
+    text-shadow: 3px 3px 2px red, -3px -3px 2px green ;
+}
+.he{
+background-color: rgb(120, 214, 170);
+border-top: 15px solid red;
+border-bottom: 5px dashed rgb(234, 0, 255);
+}
+img{
+    width: 350px;
+    display: block;
+    margin: 0px 0px 15px 0px;
+}
+.dog{
+    opacity: 0.5;
+}
